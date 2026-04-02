@@ -1,6 +1,6 @@
 # SoftHebb — Backpropagation-Free Deep Learning from Scratch
 
-> **81.3% on MNIST. No backpropagation. No PyTorch. No GPU. Pure NumPy.**
+> **81.3% on MNIST. No backpropagation. No PyTorch. CPU only. Pure NumPy.**
 
 A from-scratch implementation of **Hebbian learning** for deep neural networks, inspired by the SoftHebb paper (Journé et al., 2022 — [arxiv:2209.11883](https://arxiv.org/abs/2209.11883)).
 
